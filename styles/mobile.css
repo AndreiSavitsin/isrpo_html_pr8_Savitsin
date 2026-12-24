@@ -1,0 +1,212 @@
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.header {
+    flex-direction: column;
+    align-items: center;
+    padding: 3%;
+    width: 100%;
+}
+
+.header nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+}
+
+.description {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    padding: 4% 3% 8%;
+    width: 100%;
+}
+
+.description div {
+    width: 100%;
+}
+
+.description h2 {
+    max-width: 100%;
+    font-size: 36px;
+}
+
+.description p {
+    max-width: 100%;
+}
+
+.description img {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.description button {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.for-whom {
+    width: 100%;
+    padding: 0 3%;
+    box-sizing: border-box;
+}
+
+.typesOfStudents {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.student {
+    width: 90%;
+    max-width: 350px;
+    margin: 5px auto;
+    box-sizing: border-box;
+}
+
+.aboutPolyGlot {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 3%;
+    width: 100%;
+}
+
+.aboutPolyGlot div {
+    width: 100%;
+}
+
+.aboutPolyGlot p {
+    max-width: 100%;
+}
+
+.cards {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cards div {
+    width: 30%;
+    margin: 5px 1%;
+    box-sizing: border-box;
+}
+
+.cards div span {
+    font-size: 14px;
+}
+
+.plan {
+    width: 100%;
+    padding: 0 3%;
+    box-sizing: border-box;
+}
+
+.plan table {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    border-spacing: 0;
+    border-collapse: collapse;
+    max-width: 100%;
+}
+
+.plan tbody {
+    display: block;
+    width: 100%;
+}
+
+.plan tr {
+    display: block;
+    width: 100%;
+}
+
+.plan td {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+.speech,
+.grammar,
+.reading,
+.listening {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.grammar div,
+.reading div,
+.listening div {
+    transform: none;
+    margin: 0;
+    padding: 0;
+}
+
+.speech img,
+.listening img {
+    display: none;
+}
+
+.speech span,
+.grammar span,
+.reading span,
+.listening span {
+    display: inline-block;
+    margin: 0;
+}
+
+.speech p,
+.grammar p,
+.reading p,
+.listening p {
+    margin: 15px 0 0;
+}
+
+.listening {
+    display: block;
+}
+
+.itemsDiv {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.itemsDiv div {
+    width: 90%;
+    max-width: 400px;
+}
+
+.contact {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.contact img {
+    display: none;
+}
+
+.footer {
+    flex-direction: column;
+    align-items: center;
+    padding: 3%;
+    width: 100%;
+}

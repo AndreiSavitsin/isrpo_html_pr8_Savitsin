@@ -1,0 +1,177 @@
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.header {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 2%;
+}
+
+.header nav ul {
+    gap: 16px;
+}
+
+.description {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 4% 3% 6%;
+    gap: 20px;
+}
+
+.description div {
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.description h2 {
+    font-size: 52px;
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+.description p {
+    max-width: 500px;
+    margin: 20px auto 0;
+}
+
+.description img {
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+.description button {
+    margin: 20px auto 0;
+    display: block;
+}
+
+.typesOfStudents {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto 0;
+}
+
+.student {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.aboutPolyGlot {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 3%;
+    width: 100%;
+}
+
+.aboutPolyGlot div {
+    width: 100%;
+}
+
+.aboutPolyGlot p {
+    max-width: 100%;
+}
+
+.aboutPolyGlot img {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.plan {
+    width: 100%;
+    padding: 0 3%;
+    box-sizing: border-box;
+}
+
+.plan table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    border-spacing: 0;
+    border-collapse: collapse;
+}
+
+.plan tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.plan tr,
+.plan td {
+    display: contents;
+}
+
+.speech,
+.grammar,
+.reading,
+.listening {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 180px;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.listening {
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.listening img,
+.speech img {
+    display: none;
+}
+
+.speech img,
+.grammar div,
+.reading div,
+.listening div {
+    transform: none;
+}
+
+.itemsDiv {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.itemsDiv div {
+    width: 90%;
+    max-width: 500px;
+}
+
+.contact {
+    padding: 3%;
+    gap: 3%;
+    width: 100%;
+}
+
+.contact img {
+    max-width: 160px;
+}
+
+.footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 2%;
+    width: 100%;
+}

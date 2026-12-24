@@ -1,0 +1,437 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Cyrillic-Regular";
+    src: url('../fonts/Baloo-Cyrillic-Regular.ttf');
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.header {
+    background-color: #c3ddfa;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 100px;
+    padding: 1%;
+}
+
+.header div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header div h1 {
+    color: #042f61;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.header div span {
+    margin-left: 10px;
+    max-width: 50px;
+    color: #43658a;
+    margin-top: 5px;
+}
+
+.header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.header nav ul li a {
+    color: black;
+    text-decoration: none;
+}
+
+.header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.description {
+    background-color: #c3ddfa;
+    border-bottom-left-radius: 150px;
+    border-bottom-right-radius: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+    padding: 2% 0 4%;
+}
+
+.description h2 {
+    margin-top: 30px;
+    color: #042f61;
+    font-weight: bold;
+    font-size: 80px;
+    max-width: 550px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.online {
+    background-color: #042f61;
+    color: white;
+    border-radius: 30px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.description p {
+    color: #43658a;
+    max-width: 450px;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.school {
+    font-weight: bold;
+    color: #042f61;
+    font-size: 20px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.description button {
+    margin-top: 30px;
+    background-color: #042f61;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 200px;
+    height: 50px;
+    border: none;
+}
+
+.description button:hover {
+    background-color: #1359a8;
+}
+
+.description button:active {
+    background-color: #1c75db;
+}
+
+.for-whom {
+    width: 100%;
+    text-align: center;
+}
+
+.for-whom h2 {
+    color: #042f61;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 30px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.typesOfStudents {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.student {
+    background-color: #c3ddfa;
+    border-radius: 10px;
+    width: 20%;
+    max-width: 200px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.beginner,
+.something,
+.understanding,
+.fastTalk {
+    background-color: #042f61;
+    color: white;
+    border-radius: 15px;
+    margin: 2px auto;
+}
+
+.beginner { width: 80px; }
+.something { width: 140px; }
+.understanding { width: 120px; }
+.fastTalk { width: 140px; }
+
+.student span {
+    color: #43658a;
+    margin-top: 5px;
+    display: block;
+}
+
+.aboutPolyGlot {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 2%;
+}
+
+.aboutPolyGlot h2 {
+    color: #042f61;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 30px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.aboutPolyGlot p {
+    color: #43658a;
+    font-size: 20px;
+    max-width: 580px;
+    margin-bottom: 30px;
+}
+
+.aboutPolyGlot strong {
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+}
+
+.cards div {
+    margin: 5px;
+    background-color: #c3ddfa;
+    border-radius: 10px;
+    width: 33%;
+    max-width: 150px;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.cards div p {
+    background-color: #042f61;
+    border-radius: 10px;
+    color: white;
+    font-size: 24px;
+    padding: 5px;
+    transform: translateY(25px);
+}
+
+.cards div span {
+    color: #43658a;
+    font-size: 20px;
+}
+
+.plan {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.plan table {
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+
+.speech {
+    background-color: #c3ddfa;
+    border-radius: 10px;
+    width: 300px;
+    height: 470px;
+    padding: 30px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.grammar,
+.reading {
+    background-color: #c3ddfa;
+    border-radius: 10px;
+    width: 350px;
+    height: 225px;
+    padding: 30px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.listening {
+    background-color: #c3ddfa;
+    border-radius: 10px;
+    width: 720px;
+    height: 225px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+
+.pSpeech,
+.pGrammar,
+.pReading,
+.pListening {
+    background-color: #042f61;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+    display: inline-block;
+}
+
+.speech p,
+.grammar p,
+.reading p,
+.listening p {
+    color: #43658a;
+    max-width: 300px;
+    margin: 20px auto 0;
+}
+
+.speech img {
+    transform: translateX(30px);
+}
+
+.grammar div {
+    transform: translateY(30px);
+}
+
+.reading div {
+    transform: translateY(30px);
+}
+
+.listening img {
+    transform: translateY(0);
+}
+
+.listening div {
+    transform: translateY(30px);
+}
+
+#planh,
+#costh,
+#hcontact {
+    color: #042f61;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 30px;
+    font-family: "Cyrillic-Regular", sans-serif;
+    text-align: center;
+}
+
+.itemsDiv {
+    display: flex;
+    justify-content: center;
+}
+
+.itemsDiv div {
+    background-color: #c3ddfa;
+    border-radius: 10px;
+    width: 25%;
+    max-width: 300px;
+    margin: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1% 0;
+}
+
+.itemsDiv div h3 {
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.itemsDiv div p {
+    color: black;
+    max-width: 280px;
+    margin: 0 auto 10px;
+    transform: translateX(10px);
+}
+
+.itemsDiv div b {
+    background-color: #042f61;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+    display: inline-block;
+}
+
+.itemsDiv div span {
+    margin-bottom: 10px;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    padding: 2%;
+}
+
+.contact img {
+    transform: rotateY(180deg) rotateX(180deg);
+}
+
+.contact div {
+    max-width: 300px;
+    text-align: center;
+}
+
+.contact div input[type="text"],
+.contact div input[type="tel"] {
+    background-color: #c3ddfa;
+    color: white;
+    width: 200px;
+    height: 40px;
+    border: 1px solid #042f61;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.contact div button {
+    background-color: #042f61;
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+}
+
+.contact div button:hover {
+    background-color: #1359a8;
+}
+
+.contact div button:active {
+    background-color: #1c75db;
+}
+
+.footer {
+    background-color: #042f61;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 50px;
+    padding: 1%;
+}
+
+.footer div:nth-child(1) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.footer div:nth-child(1) h2 {
+    margin-right: 10px;
+    font-family: "Cyrillic-Regular", sans-serif;
+}
+
+.footer div:nth-child(1) span {
+    max-width: 50px;
+}
+
+.footer div:nth-child(2) img {
+    filter: brightness(0) invert(1);
+    margin: 0 5px;
+}
